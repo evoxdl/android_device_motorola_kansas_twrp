@@ -73,7 +73,7 @@ fastboot flash vendor_boot out/target/product/kansas/vendor_boot.img
 ## Special Thanks
 - **[@Dip184](https://github.com/Dip184)** — for the decryption guide and all
 - **[@koaaN](https://github.com/koaaN)** — for the security patch level sync script
-- **[@perilouspike](https://github.com/perilouspike)** — for the base device tree
+- **[@u8void](https://github.com/u8void)** — for the base device tree
 - **TeamWin Recovery Project (TWRP)** — for the recovery framework and `prepdecrypt` mechanism this build's decrypt fix is built on
 - **PitchBlack Recovery Project** — for the recovery this device tree targets
 
